@@ -3,32 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   
-  <title>Frontend Mentor | IP Address Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <title>IP Address Tracker</title>
 </head>
+
 <body>
 
-  IP Address Tracker
+  <header>
+    <h1>IP Address Tracker</h1>
+    
+    <form id="ip-search-form">
+    <input type="text" id="ip-input" placeholder="Search for any IP address or domain" required>
+    <button type="submit">
+      <img src="./images/icon-arrow.svg" alt="Search">
+    </button>
+    </form>
+  </header>
 
-  Search for any IP address or domain
+  <main>
+   <!-- Results Card -->
+   <section class="results_card">
+      <div class="result">
+        <h2>IP Address</h2>
+        <p id="ipResult">192.212.174.101</p>
+      </div>
 
-  IP Address
-  Location
-  Timezone
-    UTC <!-- add offset value dynamically using the API -->
-  ISP
+      <div class="result">
+        <h2>Location</h2>
+        <p id="locationResult">Brooklyn, NY 10001</p>
+      </div>
+
+      <div class="result">
+        <h2>Timezone</h2>
+        <p id="timezoneResult">UTC -05:00</p>
+      </div>
+
+      <div class="result">
+        <h2>ISP</h2>
+        <p id="ispResult">SpaceX Starlink</p>
+      </div>
+    </section>
+   
+    <!-- Map -->
+    <div id="map"></div>
+  </main>
   
   <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+    Coded by <a href="#">Rashaad Galloway</a>.
   </div>
 </body>
 </html>
