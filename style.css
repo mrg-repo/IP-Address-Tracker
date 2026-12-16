@@ -1,2 +1,49 @@
+body {
+    margin: 0;
+    font-family: "Rubik", sans-serif;
+}
+
+/* Header */
+header {
+    height: 280px;
+    background-image: url("./images/pattern-bg-desktop.png");
+    background-size: cover;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    padding: 29px 0 27px;
+    color: white;
+    font-weight: 500;
+}
+
+/* Search bar */
+form {
+    display: flex;
+    max-width: 555px;
+    margin: 0 auto;
+}
+
+input {
+    width: 100%;
+    padding: 0 24px;
+    border: none;
+    border-radius: 15px 0 0 15px;
+    color: hsl(0, 0%, 17%);
+    font-family: "Rubik", sans-serif;
+    font-size: 18px;
+}
+
+button {
+    height: 58px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 0 15px 15px 0;
+    background-color: black;
+}
+
+
 .attribution { font-size: 11px; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
+
