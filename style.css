@@ -43,6 +43,39 @@ button {
     background-color: black;
 }
 
+/* Results card */
+.results_card {
+    display: flex;
+    max-width: 1110px;
+    margin: -80px auto 0;
+    padding: 37px 0;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
+}
+
+.result {
+    width: 25%;
+    padding: 0 32px;
+    border-right: 1px solid hsl(0, 0%, 85%);
+}
+
+.result:last-child {
+    border: none;
+}
+
+h2 {
+    margin: 0 0 13px;
+    color: hsl(0, 0%, 59%);
+    font-size: 12px;
+}
+
+p {
+    margin: 0;
+    color: hsl(0, 0%, 17%);
+    font-size: 26px;
+    font-weight: 500;
+}
 
 .attribution { font-size: 11px; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
