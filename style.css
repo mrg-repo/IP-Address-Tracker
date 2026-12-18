@@ -21,6 +21,7 @@ h1 {
 /* Search bar */
 form {
     display: flex;
+    width: 87%;
     max-width: 555px;
     margin: 0 auto;
 }
@@ -52,6 +53,7 @@ button:hover {
 /* Results card */
 .results_card {
     display: flex;
+    width: 87%;
     max-width: 1110px;
     position: absolute;
     top: -80px;
@@ -100,4 +102,39 @@ main {
 
 .attribution { font-size: 11px; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
+
+/* Phone layout */
+@media (max-width: 1024px) {
+    header {
+        height: 300px;
+        background-image: url("./images/pattern-bg-mobile.png");
+    }
+
+    h1 {
+        padding: 26px 0 29px;
+        font-size: 26px;
+    }
+
+    .results_card {
+        flex-direction: column;
+        gap: 24px;
+        top: -132px;
+        padding: 26px 0;
+        text-align: center;
+    }
+
+    .result {
+        width: auto;
+        border: none;
+    }
+
+    h2 {
+        margin-bottom: 8px;
+        font-size: 10px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+}
 
