@@ -53,7 +53,12 @@ button:hover {
 .results_card {
     display: flex;
     max-width: 1110px;
-    margin: -80px auto 0;
+    position: absolute;
+    top: -80px;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    margin: 0 auto;
     padding: 37px 0;
     background-color: white;
     border-radius: 15px;
@@ -81,6 +86,16 @@ p {
     color: hsl(0, 0%, 17%);
     font-size: 26px;
     font-weight: 500;
+}
+
+/* Map */
+main {
+    position: relative;
+}
+
+#map {
+    z-index: 0;
+    height: 520px;
 }
 
 .attribution { font-size: 11px; text-align: center; }
