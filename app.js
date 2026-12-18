@@ -37,7 +37,7 @@ const apiKey = "at_o2UAO5lrHMNXwTTt42fA9qU9WIgGJ";
 async function getIpData(search) {
     let url = `https://geo.ipify.org/api/v2/country,city?apiKey=${apiKey}`;
 
-        if (search.includes(":") || !isNaN(search.charAt(0))) {
+    if (search.includes(":") || !isNaN(search.charAt(0))) {
         url = url + `&ipAddress=${search}`;
     } else {
         url = url + `&domain=${search}`;
@@ -53,9 +53,13 @@ async function getIpData(search) {
         const data = await response.json();
 
         showResults(data);
+        errorMessage.textContent = "";
+
     } catch (error) {
         console.error("Error: ", error.message);
+        errorMessage.textContent = "IP address or domain not found.";
     }
+    
 }
 
 // Show the results on the card
