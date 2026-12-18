@@ -23,12 +23,12 @@
     <h1>IP Address Tracker</h1>
 
     <form id="ip-search-form">
-    <input type="text" id="ip-input" placeholder="Search for any IP address or domain" required>
+    <input type="text" id="ip-input" placeholder="Search for any IP address or domain" aria-label="Search for any IP address or domain" required>
     <button type="submit">
       <img src="./images/icon-arrow.svg" alt="Search">
     </button>
     </form>
-    <p id="errorMessage"></p>
+    <p id="errorMessage" aria-live="polite"></p>
   </header>
 
   <main>
