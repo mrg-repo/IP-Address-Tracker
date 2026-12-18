@@ -1,3 +1,13 @@
+// Grab DOM elements
+const ipResult = document.getElementById("ipResult");
+// console.log(ipResult);
+const locationResult = document.getElementById("locationResult");
+// console.log(locationResult);
+const timezoneResult = document.getElementById("timezoneResult");
+// console.log(timezoneResult);
+const ispResult = document.getElementById("ispResult");
+// console.log(ispResult);
+
 // Create the map and the pin
 const map = L.map("map").setView([40.65, -73.95], 13);
 
@@ -32,11 +42,20 @@ async function getIpData(search) {
 
         const data = await response.json();
 
-        console.log(data);
+        showResults(data);
     } catch (error) {
         console.error("Error: ", error.message);
     }
 }
+
+// Show the results on the card
+function showResults(data) {
+    ipResult.textContent = data.ip;
+    locationResult.textContent = `${data.location.city}, ${data.location.region} ${data.location.postalCode}`;
+    timezoneResult.textContent = `UTC ${data.location.timezone}`;
+    ispResult.textContent = data.isp;
+}
+
 
 // Test call
 //getIpData("8.8.8.8");
