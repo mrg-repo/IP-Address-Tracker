@@ -59,7 +59,7 @@ I built the HTML structure first, then styled the page from the top down, then a
 
 ### What I learned
 
-One of the main things I learned was that you should keep all work that uses api data in one place. The showResults function only runs after the ipify api sends data back so everything that needs that data goes inside it which fills in the card and moving the map and the pin.
+One of the main things I learned was that you should keep all work that uses api data in one place. The showResults function only runs after the ipify api sends data back so everything that needs that data goes inside it, which fills in the card and moves the map and the pin.
 
 
 ```javaScript
